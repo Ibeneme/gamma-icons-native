@@ -1,8 +1,8 @@
-# tonal-icons-react-native
+# gamma-icons-react-native
 
 SVG icons for React Native and Expo in four styles: outline, solid, duotone and gradient. Typed, no native code of its own, no runtime dependencies. Works in Expo Go.
 
-On the web, use [`tonal-icons-react`](https://github.com/Ibeneme/tonal-icons-react). It has the same icon names and nearly the same props.
+On the web, use [`gamma-icons-react`](https://github.com/Ibeneme/gamma-icons-react). It has the same icon names and nearly the same props.
 
 **Expo**
 
@@ -11,13 +11,13 @@ npx expo install react-native-svg
 ```
 
 ```bash
-npm install tonal-icons-react-native
+npm install gamma-icons-react-native
 ```
 
 **Bare React Native**
 
 ```bash
-npm install tonal-icons-react-native react-native-svg
+npm install gamma-icons-react-native react-native-svg
 ```
 
 ```bash
@@ -25,7 +25,7 @@ npx pod-install
 ```
 
 ```tsx
-import { Bell, Heart, Home, IconProvider } from 'tonal-icons-react-native';
+import { Bell, Heart, Home, IconProvider } from 'gamma-icons-react-native';
 
 <Home />
 <Home size={32} color="#2563eb" />
@@ -71,7 +71,7 @@ Every other `react-native-svg` `Svg` prop (`style`, `onPress`, `testID`), and `r
 ## Your own icons
 
 ```tsx
-import { createIcon } from 'tonal-icons-react-native';
+import { createIcon } from 'gamma-icons-react-native';
 
 export const Minus = createIcon('Minus', {
   outline: [['path', { d: 'M5 12h14' }]],

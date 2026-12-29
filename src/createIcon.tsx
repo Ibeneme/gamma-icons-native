@@ -40,7 +40,7 @@ export function createIcon(name: string, node: IconNode): IconComponent {
         strokeLinecap = 'round', strokeLinejoin = 'round', children, ...rest
       } = props;
       const defaults = useContext(IconContext);
-      const id = `ti-${useId().replace(/[^\w-]/g, '')}`;
+      const id = `gi-${useId().replace(/[^\w-]/g, '')}`;
       const resolved = useMemo(() => resolveGradient(gradient), [gradient]);
       const style = resolveStyle(node, props, defaults, resolved, id, '#000000');
       const labelled = rest.accessibilityLabel || rest['aria-label'];

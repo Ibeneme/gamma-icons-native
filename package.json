@@ -1,5 +1,5 @@
 {
-  "name": "tonal-icons-react-native",
+  "name": "gamma-icons-react-native",
   "version": "0.1.0",
   "description": "SVG icons for React Native and Expo in outline, solid, duotone and gradient styles. Typed, tree-shakeable, no runtime dependencies.",
   "keywords": [
@@ -15,10 +15,10 @@
   "author": "Ibeneme Ikenna",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Ibeneme/tonal-icons-react-native.git"
+    "url": "git+https://github.com/Ibeneme/gamma-icons-react-native.git"
   },
-  "homepage": "https://github.com/Ibeneme/tonal-icons-react-native#readme",
-  "bugs": "https://github.com/Ibeneme/tonal-icons-react-native/issues",
+  "homepage": "https://github.com/Ibeneme/gamma-icons-react-native#readme",
+  "bugs": "https://github.com/Ibeneme/gamma-icons-react-native/issues",
   "type": "commonjs",
   "sideEffects": false,
   "main": "./dist/index.js",
